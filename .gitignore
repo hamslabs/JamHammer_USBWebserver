@@ -1,0 +1,24 @@
+# Build outputs
+build/
+cmake-build-*/
+
+# CMake / Ninja generated files
+CMakeCache.txt
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# Firmware artifacts
+*.bin
+*.dis
+*.elf
+*.elf.map
+*.hex
+*.jlink
+*.uf2
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+*~
